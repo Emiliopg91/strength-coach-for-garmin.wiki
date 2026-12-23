@@ -1,0 +1,43 @@
+### The watch is plugged in but nothing happens (Linux)
+
+The USB rule may be missing: restart the app and enter your password when asked. Make sure no other program, such as a file manager, has the watch open over MTP.
+
+### I can't sign in to Garmin Connect on Linux
+
+A Secret Service provider, such as GNOME Keyring or KWallet, must be running to store the session.
+
+### A workout doesn't change on the watch
+
+Changed workouts are sent the next time the watch is plugged in or through Garmin Connect. Check **Devices** for the last sync.
+
+### A step has no plate notes
+
+Check that the exercise has equipment assigned, that the workout has **automatic notes** on, and that the weight can be built with your equipment; otherwise the workout lists it as a loading issue.
+
+### No progression is suggested
+
+Progression must be enabled for the exercise, with a rep range and weight increment, and every set of the latest activity must share a weight and reach the range. Activities hidden from stats don't count.
+
+### An activity has the wrong exercise or reps
+
+Edit its sets in the activity detail; records, 1RM and progression follow the edit.
+
+### There is no Health tab
+
+It only appears while you are signed in to Garmin Connect, from **Profiles**.
+
+### The assistant says Claude Code is not installed
+
+Install [Claude Code](https://claude.com/claude-code), sign in to it and open the assistant again. The app looks for the `claude` command in the `PATH`, `~/.local/bin` and `~/.claude/local`.
+
+### Windows warns about an unknown publisher
+
+The installer is not signed: choose **More info** and then **Run anyway**.
+
+### Where are the logs?
+
+In the `logs/` folder of each profile, `profiles/<name>/logs/` in the data folder (see [Where the data lives](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Profiles-settings-and-backups#where-the-data-lives)). Next to the app log, `mcp-audit.log` records every tool the assistant used and every change you approved or declined.
+
+---
+
+[Home](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Home) · [← Profiles, settings and backups](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Profiles-settings-and-backups) · [Development →](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Development)
