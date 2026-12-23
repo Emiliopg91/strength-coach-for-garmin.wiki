@@ -36,6 +36,8 @@ All the data in the screenshots, including locations, routes and maps, is fictit
 2. Follow [Getting started](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Getting-started) to import your first activities.
 3. Set up your [exercises](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Exercises-and-progression) and [equipment](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Equipment-and-plate-notes), then build your [workouts](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Workouts-and-planning).
 
+Inside the app, the **?** button opens the page of the documentation about the tab you are in, in your browser.
+
 ## Documentation
 
 **Using the app**

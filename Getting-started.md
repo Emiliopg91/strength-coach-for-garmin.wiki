@@ -1,8 +1,12 @@
 ## First launch
 
 1. Start the app. On Linux it may ask for your password to install the USB rule (see [Installation](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Installation#usb-access-on-linux)).
-2. Pick your language and units in **Settings**: English or Spanish, kilograms or pounds, kilometres or miles.
+2. Pick your language and units in **Profiles**, under *Interface settings*: English or Spanish, kilograms or pounds, kilometres or miles.
 3. A profile named after your system user is created and used, and its dialog opens for you to fill in your data. You can rename it or add more later in **Profiles**.
+
+## Help
+
+The **?** button of the top bar opens the page of this wiki about the tab you are in, in your browser. It needs an internet connection.
 
 ## Import your activities
 
