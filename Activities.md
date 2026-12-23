@@ -20,7 +20,7 @@ For a strength session you did without the watch, choose **Add activity** → **
 
 Then adjust the name, start, duration and sets, by repetitions or by time, and optionally the effort, feeling and notes. The activity counts for records, 1RM and progression, and fulfills the plan of its workout for that day. It stays in the app: it is not uploaded to Garmin Connect.
 
-The [AI assistant](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/AI-assistant#what-it-can-change) can register it too, from what you tell it.
+The [Coach](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Coach#what-it-can-change) can register it too, from what you tell it.
 
 Calories, training load and heart rate need a watch, so they are shown as not measured, and the averages and calorie estimates leave the activity out.
 
@@ -52,7 +52,7 @@ Heart rate zones, speed, laps and the GPS track on a map (street or satellite vi
 | :---: | :---: |
 
 - **Compare**: select two activities to see them side by side.
-- **Progression report**: a printable report of a period, also saved as PDF. Its cover names the profile with its user data, and its body composition includes the FFMI. It also gives the average intensity and performance.
+- **Progression report**: a printable report of a period, also saved as PDF. Its cover names the profile with its user data, and its body composition includes the FFMI. The [body measurements](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-measurements) of the period come with their change from the first to the last one. It also gives the average intensity and performance.
 
 ## Keeping an activity out
 

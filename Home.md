@@ -5,7 +5,7 @@
 
 **Strength training for Garmin watches on Linux and Windows: offline, with your data in a local file.**
 
-Plug in your watch and your activities are imported, analyzed and turned into your next workout, which goes back to the watch. No account needed; Garmin Connect sync and the AI assistant are optional.
+Plug in your watch and your activities are imported, analyzed and turned into your next workout, which goes back to the watch. No account needed; Garmin Connect sync and the AI coach are optional.
 
 ## Screenshots
 
@@ -14,8 +14,8 @@ Plug in your watch and your activities are imported, analyzed and turned into yo
 | ![Strength activity: worked muscles, intensity, performance and heart rate](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot3.png) | ![Outdoor activity with its map and heart rate](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot4.png) |
 | ![Workouts and planning calendar](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot5.png) | ![Workout detail: muscles, structure and loads](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot9.png) |
 | ![Exercises with personal records and 1RM](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot6.png) | ![Exercise detail with a progression suggestion and its history](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot7.png) |
-| ![Health metrics with the HRV chart](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot16.png) | ![The assistant answering about the bench press](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot19.png) |
-| ![Body metrics and daily calories](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot8.png) | ![Equipment: adjustable dumbbells and the weights they can be set to](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot11.png) |
+| ![Health metrics with the HRV chart](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot16.png) | ![The coach answering about the bench press](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot19.png) |
+| ![Body composition and daily calories](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot8.png) | ![Equipment: adjustable dumbbells and the weights they can be set to](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot11.png) |
 
 All the data in the screenshots, including locations, routes and maps, is fictitious.
 
@@ -25,8 +25,8 @@ All the data in the screenshots, including locations, routes and maps, is fictit
 - **[Workouts](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Workouts-and-planning)**: An editor with estimated duration, supersets and notes, a planning calendar and delivery to the watch over USB or Garmin Connect.
 - **[Equipment](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Equipment-and-plate-notes)**: Your bars, dumbbells, plates, bands and ballast, turned into notes that tell what to load for every set.
 - **[Analysis](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Home-and-training-load)**: Training load as Garmin computes it, intensity and performance of every set, muscle body maps, heatmaps, activity comparison and a printable progression report.
-- **[Body and health](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Health)**: Weight, body composition and calorie targets, and your sleep, HRV, stress, steps and calories from Garmin Connect.
-- **[AI assistant](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/AI-assistant)**: An optional chat, through Claude Code, that reads your training data and, only after you confirm, changes it: it edits your workouts, applies progressions or registers a session you did without the watch.
+- **[Body and health](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Health)**: Weight, body composition, [body measurements](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-measurements) and calorie targets, and your sleep, HRV, stress, steps and calories from Garmin Connect.
+- **[Coach](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Coach)**: An optional AI chat, through Claude Code, that reads your training data and, only after you confirm, changes it: it edits your workouts, applies progressions or registers a session you did without the watch.
 - **[Sync](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Watch-and-Garmin-Connect)**: USB import when the watch is plugged in, optional Garmin Connect sync, FIT import and export, and strength activities [registered by hand](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Activities#registering-an-activity-by-hand).
 - **[Your data](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Profiles-settings-and-backups)**: Several profiles, each with its own local SQLite database, backups to a file and restore from them.
 
@@ -49,9 +49,10 @@ Inside the app, the **?** button opens the page of the documentation about the t
 - [Exercises and progression](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Exercises-and-progression)
 - [Workouts and planning](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Workouts-and-planning)
 - [Equipment and plate notes](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Equipment-and-plate-notes)
-- [Body metrics](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-metrics)
+- [Body composition](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-composition)
+- [Body measurements](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-measurements)
 - [Health](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Health)
-- [AI assistant](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/AI-assistant)
+- [Coach](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Coach)
 - [Watch and Garmin Connect](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Watch-and-Garmin-Connect)
 - [Profiles, settings and backups](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Profiles-settings-and-backups)
 - [Troubleshooting](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Troubleshooting)

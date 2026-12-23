@@ -41,4 +41,4 @@ When a weight can't be built with your equipment, the workout says so: the weigh
 
 ---
 
-[Home](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Home) · [← Workouts and planning](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Workouts-and-planning) · [Body metrics →](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-metrics)
+[Home](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Home) · [← Workouts and planning](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Workouts-and-planning) · [Body composition →](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-composition)

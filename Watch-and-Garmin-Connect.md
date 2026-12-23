@@ -30,4 +30,4 @@ Imports, new records and new releases are notified on the desktop.
 
 ---
 
-[Home](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Home) · [← AI assistant](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/AI-assistant) · [Profiles, settings and backups →](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Profiles-settings-and-backups)
+[Home](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Home) · [← Coach](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Coach) · [Profiles, settings and backups →](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Profiles-settings-and-backups)

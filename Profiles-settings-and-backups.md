@@ -15,8 +15,8 @@ Several people can share an install. Each profile has its own database, files an
 - **Gender**: male or female, the body the muscle maps are drawn on.
 - **Date of birth**: optional, it can be left empty, saved with its **Apply** button.
 - **Height**: in meters, optional too, saved with its **Apply** button.
-- **Goal**: keep your weight, or lose or gain a half, a quarter or an eighth of a kilo a week (with pounds, a pound, a half or a quarter), for the [target calories](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-metrics#calories).
-- **Daily activity**: how much you move through the day, training aside, for the [maintenance calories](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-metrics#calories): sitting most of the day (1.2), on foot at times (1.35, the default), on foot most of the day (1.5) or a physical job (1.7).
+- **Goal**: keep your weight, or lose or gain a half, a quarter or an eighth of a kilo a week (with pounds, a pound, a half or a quarter), for the [target calories](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-composition#calories).
+- **Daily activity**: how much you move through the day, training aside, for the [maintenance calories](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-composition#calories): sitting most of the day (1.2), on foot at times (1.35, the default), on foot most of the day (1.5) or a physical job (1.7).
 - Gender and height left unset are taken from the next activity imported, from the user profile of the watch that recorded it. With a Garmin Connect session, gender, height and date of birth left unset are also taken from the Connect profile when syncing. None of them is changed once set.
 
 ## Garmin Connect
@@ -40,7 +40,7 @@ Language (English, Spanish), weight unit and distance unit, in **Profiles**. Eac
 | Linux | `~/.local/share/strength-coach-for-garmin` |
 | Windows | `%LOCALAPPDATA%\strength-coach-for-garmin` |
 
-Inside it, each profile has a folder `profiles/<name>/` with its SQLite database, `database.db`, the files still pending and its logs, in `logs/`: the app log and `mcp-audit.log`, what the assistant read and changed.
+Inside it, each profile has a folder `profiles/<name>/` with its SQLite database, `database.db`, the files still pending and its logs, in `logs/`: the app log and `mcp-audit.log`, what the coach read and changed.
 
 ---
 

@@ -1,4 +1,4 @@
-![Body metrics and daily calories](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot8.png)
+![Body composition and daily calories](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot8.png)
 
 - Enter weight and body composition (fat, muscle mass and water) by hand, or import weigh-ins from Garmin Connect.
 - Each measure has its chart over time.
@@ -19,4 +19,4 @@ They are estimates to start from: how your weight evolves tells whether they fit
 
 ---
 
-[Home](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Home) · [← Equipment and plate notes](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Equipment-and-plate-notes) · [Health →](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Health)
+[Home](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Home) · [← Equipment and plate notes](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Equipment-and-plate-notes) · [Body measurements →](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-measurements)
