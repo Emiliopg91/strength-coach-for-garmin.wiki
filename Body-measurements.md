@@ -1,3 +1,5 @@
+![Body measurements: a line per girth and the list of entries](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot24.png)
+
 The **Measurements** tab keeps the girths of your body, taken with a tape: neck, chest, waist, hips, arm and thigh, in centimeters. They tell changes the scale doesn't, such as losing waist while the weight stays the same.
 
 - **Add entry** records those of a day. Fill in only the ones you take: at least one. Each day has one entry, so choosing a day that already has one loads its values to change them.
