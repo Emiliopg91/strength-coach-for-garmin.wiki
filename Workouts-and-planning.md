@@ -7,14 +7,22 @@
 
 - **Step types**: exercise, warm-up, cool-down, recovery, rest and other.
 - **Targets**: repetitions, time or the lap button, with a fixed weight, a percentage of the 1RM or bodyweight.
+- **Ramp-up sets**: a warm-up can be a single set or several, lighter ones up to the working weight. They are edited together, with their exercise and rest in common, and loaded either by a percentage of the 1RM or by the weights you type. The watch gets each as a warm-up step, so they don't count for records, 1RM or progression. Consecutive warm-ups alike, of the same exercise, are shown this way too.
 - **Repeats**: repeat a group of steps a number of times. The exercises inside the same repeat are done in turns, as a superset.
-- **Notes** for the workout and per step, or [automatic notes](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Equipment-and-plate-notes#automatic-plate-notes) that tell what to load.
+- **Notes** for the workout and per step, or [automatic notes](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Equipment-and-plate-notes#automatic-plate-notes) that tell what to load with the equipment of the [zone](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Equipment-and-plate-notes#training-zones) of the workout.
 - **Estimated time** and **estimated weight** for the whole workout.
 - The detail view shows the muscles worked, the structure and the volume.
 
 ## Enabled workouts and progression
 
 Only enabled workouts are kept up to date and sent to the watch. Workouts with progression enabled are the ones updated when you accept a progression suggestion.
+
+## Deleting a workout
+
+**Delete workout**, in the menu of each workout and in its details, deletes it with all its plans, past ones included. The activities done with it are kept, no longer linked to a workout. Its copies are removed too:
+
+- from **Garmin Connect**, right away if you are signed in, or the next time it can be reached;
+- from the **watch**, over USB: now if it is plugged in, or the next time you plug it in.
 
 ## Planning
 

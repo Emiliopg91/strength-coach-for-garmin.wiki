@@ -30,7 +30,7 @@ It has no access to your files or the connectors of your Claude account.
 
 ## Searching the internet
 
-Ask the coach to look something up, plainly (*"search the internet for…"*) or by what you want (*"what do the latest studies say about creatine?"*), and it can search the internet and open web pages to answer. It doesn't do it on its own.
+Ask the coach to look something up, plainly (*"search the internet for…"*) or by what you want (*"what do the latest studies say about creatine?"*), and it can search the internet and open web pages to answer. It doesn't do it on its own. While it searches, the panel shows what for.
 
 The app asks you once per question:
 
@@ -48,7 +48,7 @@ Searches and pages go through Claude Code. The coach is told not to put your dat
 - **Progression**: apply a suggestion, set where an exercise stands, and change its rep range and weight increment.
 - **Workouts**: create, edit, enable or disable them, turn their progression on or off, and schedule, reschedule or unschedule them.
 - **Activities**: correct their sets, set the effort, feeling and notes, and [register the ones you did without the watch](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Activities#registering-an-activity-by-hand) from a workout, a previous activity or scratch. Tell it what was different, such as *"I did Push yesterday at 18:00, but only 6 reps in the last bench press set"*. It can delete them too, also from Garmin Connect if you are signed in.
-- **Equipment**: add, change or delete it, and choose how each exercise is loaded.
+- **Equipment**: add, change or delete it and its training zones, and choose how each exercise is loaded in each one.
 - **Your data**: record or delete body composition and [body measurements](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-measurements), and change your user data.
 
 It can also import from Garmin Connect and generate the progression report as a PDF.
