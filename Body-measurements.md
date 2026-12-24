@@ -4,7 +4,7 @@ The **Measurements** tab keeps the girths of your body, taken with a tape: neck,
 
 - **Add entry** records those of a day. Fill in only the ones you take: at least one. Each day has one entry, so choosing a day that already has one loads its values to change them.
 - Click an entry to see it, edit it or delete it.
-- The chart has a line per measurement, each at its own scale, to compare how they evolve and not their size.
+- The chart has a line per measurement with its change in cm since the first one, all at the same scale. Its legend gives the latest value of each and how much it changed.
 - **Compare**: right-click two or three entries to select them, then see them side by side.
 - The [progression report](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Activities#compare-and-report) includes those of its period, with the change from the first to the last one.
 - The [Coach](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Coach) can read them and, once you confirm, record or delete them.
