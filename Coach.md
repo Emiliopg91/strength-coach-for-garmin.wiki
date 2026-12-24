@@ -13,8 +13,9 @@ An optional chat about your training, progression, recovery and nutrition, which
 
 ## Asking
 
+- A new conversation suggests a few questions to start with, about the activity, exercise or workout attached if there is one. Click one to send it.
 - **Enter** sends the question and **Shift+Enter** adds a line. **Escape** or **Stop** stops the reply.
-- **Ask the coach**, in the detail of an activity, an exercise or a workout, attaches it to your next question.
+- **Ask the coach**, in the detail of an activity, an exercise or a workout, starts a new conversation with it attached to your first question.
 - Each conversation has its own tab, and several can be answered at once. They are forgotten when you close their tab or the app.
 - **Export conversation as PDF** saves the one shown.
 - It answers in the language and units of the app.
@@ -30,7 +31,7 @@ It has no access to your files, the web or the connectors of your Claude account
 ![Confirmation of a change the coach asks for](https://raw.githubusercontent.com/Emiliopg91/strength-coach-for-garmin/main/resources/screenshots/screenshot20.png)
 
 - **Progression**: apply a suggestion, set where an exercise stands, and change its rep range and weight increment.
-- **Workouts**: create, edit, enable or disable them, turn their progression on or off, and schedule or unschedule them.
+- **Workouts**: create, edit, enable or disable them, turn their progression on or off, and schedule, reschedule or unschedule them.
 - **Activities**: correct their sets, set the effort, feeling and notes, and [register the ones you did without the watch](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Activities#registering-an-activity-by-hand) from a workout, a previous activity or scratch. Tell it what was different, such as *"I did Push yesterday at 18:00, but only 6 reps in the last bench press set"*. It can delete them too, also from Garmin Connect if you are signed in.
 - **Equipment**: add, change or delete it, and choose how each exercise is loaded.
 - **Your data**: record or delete body composition and [body measurements](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Body-measurements), and change your user data.
