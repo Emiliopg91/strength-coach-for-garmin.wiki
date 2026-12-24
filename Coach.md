@@ -24,7 +24,20 @@ An optional chat about your training, progression, recovery and nutrition, which
 
 Activities with their sets and heart rate, exercises with their history and records, progression suggestions, sets per muscle, workouts and their schedule, equipment, body composition, body measurements, daily health metrics and your user data.
 
-It has no access to your files, the web or the connectors of your Claude account.
+It has no access to your files or the connectors of your Claude account.
+
+## Searching the internet
+
+Ask the coach to look something up, plainly (*"search the internet for…"*) or by what you want (*"what do the latest studies say about creatine?"*), and it can search the internet and open web pages to answer. It doesn't do it on its own.
+
+The app asks you once per question:
+
+- **Accept** allows every search and page it needs until it replies. The next question asks again.
+- **Reject** makes it answer without the internet.
+
+**Accept all**, in the changes to your data, doesn't cover the internet, and allowing the internet doesn't accept any change.
+
+Searches and pages go through Claude Code. The coach is told not to put your data in them; `mcp-audit.log` records each one.
 
 ## What it can change
 
@@ -41,10 +54,13 @@ It can also import from Garmin Connect and generate the progression report as a 
 The app shows every change to your data before making it, with the current and new values:
 
 - **Accept** or **Reject** answers just that change.
-- **Accept all** also accepts, without asking, the rest of the changes of the same question, except deletions, which are always asked.
-- **Cancel** declines it and the rest of the changes of the same question.
 
-The tools it used and the changes you accepted or declined are recorded in `mcp-audit.log`, in the [logs of the profile](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Profiles-settings-and-backups#where-the-data-lives).
+When it is going to make several changes to answer the same question, there are two more options:
+
+- **Accept all** also accepts, without asking, the rest of them, except deletions, which are always asked.
+- **Cancel** declines it and the rest of them.
+
+The tools it used and the changes and internet accesses you accepted or declined are recorded in `mcp-audit.log`, in the [logs of the profile](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Profiles-settings-and-backups#where-the-data-lives).
 
 ## Memory
 
