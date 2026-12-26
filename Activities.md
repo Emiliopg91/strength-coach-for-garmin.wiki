@@ -4,7 +4,7 @@
 
 ## The list
 
-Above the list, a chart shows each week of the last 6 months by sport: activities, time, load or active calories. It is hidden while the list is filtered.
+Above the list, a chart shows each week of the last 6 months by sport: activities, time, load, active calories or the Body Battery they drained, without the activities where it isn't known. It is hidden while the list is filtered.
 
 **Add activity** imports activities from disk, Garmin Connect or a plugged watch, or registers one by hand.
 
@@ -23,6 +23,10 @@ Then adjust the name, start, duration and sets, by repetitions or by time, and o
 The [Coach](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Coach#what-it-can-change) can register it too, from what you tell it.
 
 Calories, training load and heart rate need a watch, so they are shown as not measured, and the averages and calorie estimates leave the activity out.
+
+## The details of an activity
+
+Along with its times, calories, training load and training effect, each activity shows the **Body Battery** as it started and ended, with the change between both. It comes from the file of the watch, so it can't be edited. It isn't shown in the activities imported before the app kept it, when the watch doesn't record it, nor when it was at its minimum of 5 all along, as then it doesn't tell what the activity took.
 
 ## Strength activities
 

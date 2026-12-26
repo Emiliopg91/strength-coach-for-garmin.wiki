@@ -26,9 +26,20 @@ Edit its sets in the activity detail; records, 1RM and progression follow the ed
 
 It only appears while you are signed in to Garmin Connect, from **Profiles**.
 
-### The coach says Claude Code is not installed
+### The coach says its provider is not installed, or doesn't list it
 
-Install [Claude Code](https://claude.com/claude-code), sign in to it and open the coach again. The app looks for the `claude` command in the `PATH`, `~/.local/bin` and `~/.claude/local`.
+Install [Claude Code](https://claude.com/claude-code), [Codex](https://developers.openai.com/codex/cli) or [GitHub Copilot CLI](https://docs.github.com/copilot/how-tos/copilot-cli), sign in to it and open the coach again. The app looks for their commands in the `PATH` and in these folders:
+
+- `claude`: `~/.local/bin` and `~/.claude/local`.
+- `codex` and `copilot`: `~/.local/bin` and `~/.npm-global/bin`.
+
+### The coach says Codex is too old
+
+It needs Codex 0.180 or later: older versions may not keep the coach away from your files. Update it and ask again.
+
+### GitHub Copilot stops as soon as I ask
+
+Update Copilot CLI: older versions don't know some of the options that keep the coach away from your files and your conversations out of your GitHub account. It was tested with 1.0.129.
 
 ### Windows warns about an unknown publisher
 

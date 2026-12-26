@@ -4,12 +4,15 @@ An optional chat about your training, progression, recovery and nutrition, which
 
 ## Setting it up
 
-1. Install [Claude Code](https://claude.com/claude-code) on your computer and sign in to it with your Claude account. The coach uses that sign-in; the app doesn't ask for any key.
+1. Install one of these on your computer and sign in to it with your account. The coach uses that sign-in; the app doesn't ask for any key.
+   - [Claude Code](https://claude.com/claude-code), of Anthropic.
+   - [Codex](https://developers.openai.com/codex/cli), of OpenAI, version 0.180 or later.
+   - [GitHub Copilot CLI](https://docs.github.com/copilot/how-tos/copilot-cli), tested with version 1.0.129.
 2. Open the coach from the top bar, and then its settings.
-3. Choose **Claude Code** as the provider, the model and the thinking effort: a higher one is slower and costs more of your plan.
+3. Choose the provider, among those installed, the model and the thinking effort: a higher one is slower and costs more of your plan.
 
 > [!IMPORTANT]
-> This is the one feature that sends your training data to an AI service: your questions, and the data the coach reads to answer them, are processed by Claude under the terms of your account. With the provider set to **Off**, nothing is sent.
+> This is the one feature that sends your training data to an AI service: your questions, and the data the coach reads to answer them, are processed by the provider you choose under the terms of your account with it. With the provider set to **Off**, nothing is sent.
 
 ## Asking
 
@@ -21,13 +24,13 @@ An optional chat about your training, progression, recovery and nutrition, which
 - Each conversation has its own tab, and several can be answered at once. They are forgotten when you close their tab or the app.
 - **Export conversation as PDF** saves the one shown.
 - It answers in the language and units of the app.
-- It is friendly but demanding: it tells you plainly what is holding back your progress, and what to do about it.
+- It is encouraging and honest: it tells you what is holding back your progress, and what to do about it.
 
 ## What it can read
 
-Activities with their sets and heart rate, exercises with their history and records, progression suggestions, sets per muscle, workouts and their schedule, equipment, body composition, body measurements, daily health metrics and your user data.
+Activities with their sets, [intensity and performance](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Activities#intensity-and-performance), heart rate, Body Battery and whether you [kept them out](https://github.com/Emiliopg91/strength-coach-for-garmin/wiki/Activities#keeping-an-activity-out) of the stats or the report, exercises with their history and records, progression suggestions, sets per muscle, workouts and their schedule, equipment, body composition, body measurements, daily health metrics and your user data.
 
-It has no access to your files or the connectors of your Claude account.
+It has no access to your files or the connectors of your account.
 
 ## Searching the internet
 
@@ -40,7 +43,7 @@ The app asks you once per question:
 
 **Accept all**, in the changes to your data, doesn't cover the internet, and allowing the internet doesn't accept any change.
 
-Searches and pages go through Claude Code. The coach is told not to put your data in them; `mcp-audit.log` records each one.
+Searches and pages go through the provider. The coach is told not to put your data in them; `mcp-audit.log` records each search. With Codex and Copilot, another process does the search, which gets what to look for but neither your data nor the conversation, so it takes longer.
 
 ## What it can change
 
